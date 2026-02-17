@@ -58,8 +58,5 @@ public class ProductAPIController {
         return  "Product with id "+id+" has been deleted success.";
     }
 
-    @GetMapping("api/search")
-    List<Product> searchProducts(@Param("keyword") String keyword) {
-        return productRepository.findAllByKeyword(keyword);
-    }
+
 }
